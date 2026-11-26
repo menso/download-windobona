@@ -44,19 +44,19 @@ tell application "Finder"
 		set toolbar visible of container window to false
 		set statusbar visible of container window to false
 		set sidebar width of container window to 0
-		set the bounds of container window to {400, 100, 1000, 500}
+		set the bounds of container window to {400, 100, 1000, 600}
 		set theViewOptions to the icon view options of container window
 		set arrangement of theViewOptions to not arranged
 		set icon size of theViewOptions to 96
 		set background picture of theViewOptions to file ".background:background.png"
-		set position of item "$APP" of container window to {150, 180}
-		set position of item "Applications" of container window to {450, 180}
+		set position of item "$APP" of container window to {150, 230}
+		set position of item "Applications" of container window to {450, 230}
 		update without registering applications
 		delay 1
 		-- re-apply: some of the above don't reliably stick the first time
 		set toolbar visible of container window to false
 		set statusbar visible of container window to false
-		set the bounds of container window to {400, 100, 1000, 500}
+		set the bounds of container window to {400, 100, 1000, 600}
 		update without registering applications
 		delay 1
 		close
